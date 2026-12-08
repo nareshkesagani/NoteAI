@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+backend/uploads/
+rag_engine/storage/
+dist/
+*.faiss
+*.tmp
