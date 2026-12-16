@@ -58,3 +58,14 @@ export async function deleteNote(id) {
 
   return true;
 }
+
+// GET: Fetch all documents
+export async function getDocuments() {
+  const response = await fetch(`${API_URL}/documents`);
+
+  if (!response.ok) {
+    throw new Error("Failed to fetch documents");
+  }
+
+  return response.json();
+}
